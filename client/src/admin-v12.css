@@ -5,22 +5,22 @@ html.crm-mode,html.crm-mode body,html.crm-mode button,html.crm-mode input,html.c
 
 /* ---- Leads table: clean, structured desktop UI ---- */
 .crm-mode .admin-shell .table-card table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed}
-.crm-mode .admin-shell .table-wrap{width:100%;overflow:hidden;max-width:100%}
+.crm-mode .admin-shell .table-wrap{width:100%;max-width:100%;overflow:hidden}
 .crm-mode .admin-shell .table-card thead th{position:sticky;top:0;z-index:3;background:#fff;color:#505661;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-align:left;padding:10px 12px;border-bottom:1px solid #f4f7ff;white-space:nowrap}
 .crm-mode .admin-shell .table-card tbody tr{border-bottom:1px solid #f4f7ff;transition:background .12s ease}
 .crm-mode .admin-shell .table-card tbody tr:nth-child(even){background:#fbfdff}
 .crm-mode .admin-shell .table-card tbody tr:hover{background:#f4f7ff}
 .crm-mode .admin-shell .table-card td{padding:10px 12px;font-size:13px;color:#171717;vertical-align:middle;overflow-wrap:anywhere}
 .crm-mode .admin-shell .table-card td:first-child{width:40px;padding-left:12px}
-.crm-mode .admin-shell .table-card td:nth-child(2){width:18%}
-.crm-mode .admin-shell .table-card td:nth-child(3){width:13%}
-.crm-mode .admin-shell .table-card td:nth-child(4){width:11%}
-.crm-mode .admin-shell .table-card td:nth-child(5){width:10%}
-.crm-mode .admin-shell .table-card td:nth-child(6){width:12%}
+.crm-mode .admin-shell .table-card td:nth-child(2){width:19%}
+.crm-mode .admin-shell .table-card td:nth-child(3){width:14%}
+.crm-mode .admin-shell .table-card td:nth-child(4){width:12%}
+.crm-mode .admin-shell .table-card td:nth-child(5){width:11%}
+.crm-mode .admin-shell .table-card td:nth-child(6){width:13%}
 .crm-mode .admin-shell .table-card td:nth-child(7){width:7%}
 .crm-mode .admin-shell .table-card td:nth-child(8){width:8%}
 .crm-mode .admin-shell .table-card td:nth-child(9){width:10%}
-.crm-mode .admin-shell .table-card td:last-child{width:11%;overflow:visible}
+.crm-mode .admin-shell .table-card td:last-child{width:14%;overflow:visible}
 .crm-mode .admin-shell .table-card .lead-name{color:#b94700;font-weight:600;font-size:14px;text-decoration:none;display:inline-block;white-space:normal}
 .crm-mode .admin-shell .table-card .lead-name:hover{color:#8a3600;text-decoration:underline}
 .crm-mode .admin-shell .table-card .lead-meta{display:block;font-size:11px;color:#505661;margin-top:2px;white-space:normal;line-height:1.4}
