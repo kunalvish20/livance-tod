@@ -41,6 +41,20 @@ html.crm-mode,html.crm-mode body,html.crm-mode button,html.crm-mode input,html.c
 .crm-mode .admin-shell .bulk-bar label.check{margin:0}
 .crm-mode .admin-shell .bulk-bar .stage-badge{font-size:11px;padding:3px 9px}
 
+/* ---- Custom month picker ---- */
+.crm-mode .admin-shell .month-picker{position:relative;display:inline-block}
+.crm-mode .admin-shell .month-picker-btn{display:flex;align-items:center;gap:10px;font:inherit;font-size:14px;background:#fff;border:1px solid #cedcfa;border-radius:10px;min-height:52px;padding:10px 14px;cursor:pointer;color:#171717}
+.crm-mode .admin-shell .month-picker-btn:hover{border-color:#b94700}
+.crm-mode .admin-shell .month-picker-panel{position:absolute;top:calc(100% + 8px);left:0;z-index:50;background:#fff;border:1px solid #cedcfa;border-radius:12px;padding:14px;box-shadow:0 12px 32px rgba(20,33,61,.12);min-width:260px}
+.crm-mode .admin-shell .month-picker-year{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.crm-mode .admin-shell .month-picker-year button{background:transparent;border:0;border-radius:8px;width:32px;height:32px;font-size:16px;color:#171717;cursor:pointer}
+.crm-mode .admin-shell .month-picker-year button:hover{background:#f4f7ff}
+.crm-mode .admin-shell .month-picker-year-label{font-weight:650;font-size:15px;min-width:44px;text-align:center}
+.crm-mode .admin-shell .month-picker-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.crm-mode .admin-shell .month-picker-grid button{background:transparent;border:0;border-radius:8px;padding:10px;font-size:13px;color:#171717;cursor:pointer}
+.crm-mode .admin-shell .month-picker-grid button:hover{background:#f4f7ff}
+.crm-mode .admin-shell .month-picker-grid button.selected{background:#b94700;color:#fff}
+
 /* Desktop: table fills container, no horizontal scroll */
 @media(min-width:851px){
   .crm-mode .admin-shell .table-card table{min-width:0;width:100%}
