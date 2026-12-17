@@ -26,3 +26,9 @@
 
 - [Home](https://livance.co.in/): Overview of Livance and its services.
 - [Contact Livance](https://livance.co.in/contact): Enquiries and site visits.
+
+## Legal
+
+- [Privacy Policy](https://livance.co.in/privacy-policy): How Livance collects, uses and protects your personal details.
+- [Terms and Conditions](https://livance.co.in/terms): Terms for using Livance workspaces, virtual offices and this website.
+- [Refund and Cancellation Policy](https://livance.co.in/refund-policy): How refunds and cancellations work at Livance.
