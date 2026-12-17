@@ -4,23 +4,32 @@ html.crm-mode,html.crm-mode body,html.crm-mode button,html.crm-mode input,html.c
 .crm-mode .admin-shell .workspace{min-width:0}.crm-mode .admin-shell h1{font-size:clamp(25px,2.35vw,36px);letter-spacing:-.035em;line-height:1.18}.crm-mode .admin-shell h2{font-size:19px;line-height:1.35;letter-spacing:-.02em}.crm-mode .admin-shell h3{font-size:15px;font-weight:650}.crm-mode .admin-shell .lead-filters{gap:16px;align-items:end}.crm-mode .admin-shell label{display:grid;gap:8px;min-width:0;color:#171717;font-size:13px;font-weight:550;line-height:1.4}.crm-mode .admin-shell label.check{display:flex;align-items:center}.crm-mode .admin-shell input:not([type=checkbox],[type=radio]),.crm-mode .admin-shell textarea{font:inherit;font-size:14px;background:#ffffff;color:#171717;border:1px solid #cedcfa;border-radius:10px;min-height:52px;padding:10px 14px;width:100%;min-width:0}.crm-mode .admin-shell textarea{min-height:100px;resize:vertical}.crm-mode .admin-shell .lead-form-grid{gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}.crm-mode .admin-shell .add-lead{scroll-margin-top:20px}.crm-mode .admin-shell .add-lead form{gap:18px}.crm-mode .admin-shell .add-lead form h3{margin:8px 0 0;border-top:1px solid #f4f7ff;padding-top:16px}.crm-mode .admin-shell .add-lead form h3:first-child{border:0;padding-top:0}.crm-mode .admin-shell .lead-name{padding:0;text-align:left;min-height:0;display:inline;color:#b94700;background:transparent;border:0;white-space:normal;font-size:14px}.crm-mode .admin-shell td{vertical-align:top}.crm-mode .admin-shell .table-wrap{width:100%;max-width:100%;overflow-x:auto}.crm-mode .admin-shell .lv-stage-negotiation{background:#f4f7ff;color:#b94700}.crm-mode .admin-shell .lv-stage-negotiation>span{background:#b94700}.crm-mode .admin-shell .table-card td .lv-select-trigger{min-height:44px;font-size:13px!important}.crm-mode .admin-shell .lead-filters .filter-actions{display:flex;gap:10px;flex-wrap:wrap}.crm-mode .admin-shell .lead-board{grid-template-columns:repeat(7,minmax(220px,1fr));overflow:auto}.crm-mode .admin-shell .lead-tabs{gap:8px}.crm-mode .admin-shell .stats article{min-width:0}.crm-mode .admin-shell .lv-select-list{font-family:Figtree,system-ui,sans-serif}
 
 /* ---- Leads table: clean, structured desktop UI ---- */
-.crm-mode .admin-shell .table-card table{width:100%;border-collapse:separate;border-spacing:0}
-.crm-mode .admin-shell .table-card thead th{position:sticky;top:0;z-index:3;background:#fff;color:#505661;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-align:left;padding:14px 16px;border-bottom:1px solid #f4f7ff;white-space:nowrap}
+.crm-mode .admin-shell .table-card table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed}
+.crm-mode .admin-shell .table-wrap{width:100%;overflow:hidden;max-width:100%}
+.crm-mode .admin-shell .table-card thead th{position:sticky;top:0;z-index:3;background:#fff;color:#505661;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-align:left;padding:10px 12px;border-bottom:1px solid #f4f7ff;white-space:nowrap}
 .crm-mode .admin-shell .table-card tbody tr{border-bottom:1px solid #f4f7ff;transition:background .12s ease}
 .crm-mode .admin-shell .table-card tbody tr:nth-child(even){background:#fbfdff}
 .crm-mode .admin-shell .table-card tbody tr:hover{background:#f4f7ff}
-.crm-mode .admin-shell .table-card td{padding:14px 16px;font-size:13px;color:#171717;vertical-align:middle}
-.crm-mode .admin-shell .table-card td:first-child{width:44px;padding-left:16px}
-.crm-mode .admin-shell .table-card td:last-child{width:150px;white-space:nowrap}
-.crm-mode .admin-shell .table-card .lead-name{color:#b94700;font-weight:600;font-size:14px;text-decoration:none;display:inline-block}
+.crm-mode .admin-shell .table-card td{padding:10px 12px;font-size:13px;color:#171717;vertical-align:middle;overflow-wrap:anywhere}
+.crm-mode .admin-shell .table-card td:first-child{width:40px;padding-left:12px}
+.crm-mode .admin-shell .table-card td:nth-child(2){width:18%}
+.crm-mode .admin-shell .table-card td:nth-child(3){width:13%}
+.crm-mode .admin-shell .table-card td:nth-child(4){width:11%}
+.crm-mode .admin-shell .table-card td:nth-child(5){width:10%}
+.crm-mode .admin-shell .table-card td:nth-child(6){width:12%}
+.crm-mode .admin-shell .table-card td:nth-child(7){width:7%}
+.crm-mode .admin-shell .table-card td:nth-child(8){width:8%}
+.crm-mode .admin-shell .table-card td:nth-child(9){width:10%}
+.crm-mode .admin-shell .table-card td:last-child{width:11%;overflow:visible}
+.crm-mode .admin-shell .table-card .lead-name{color:#b94700;font-weight:600;font-size:14px;text-decoration:none;display:inline-block;white-space:normal}
 .crm-mode .admin-shell .table-card .lead-name:hover{color:#8a3600;text-decoration:underline}
-.crm-mode .admin-shell .table-card .lead-meta{display:block;font-size:11.5px;color:#505661;margin-top:2px;white-space:normal}
+.crm-mode .admin-shell .table-card .lead-meta{display:block;font-size:11px;color:#505661;margin-top:2px;white-space:normal;line-height:1.4}
 .crm-mode .admin-shell .table-card .value-cell{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
 .crm-mode .admin-shell .table-card .date-cell{white-space:nowrap;color:#505661}
-.crm-mode .admin-shell .table-card .actions{display:flex;gap:8px;align-items:center}
-.crm-mode .admin-shell .table-card .actions .secondary{font-size:12px;padding:6px 12px;min-height:34px}
-.crm-mode .admin-shell .table-card .stage-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:650;white-space:nowrap}
-.crm-mode .admin-shell .table-card .stage-badge .stage-dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.crm-mode .admin-shell .table-card .actions{display:flex;gap:6px;align-items:center;justify-content:flex-start;white-space:nowrap}
+.crm-mode .admin-shell .table-card .actions .secondary{font-size:11px;padding:5px 10px;min-height:32px;white-space:nowrap}
+.crm-mode .admin-shell .table-card .stage-badge{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;font-size:10.5px;font-weight:650;white-space:nowrap}
+.crm-mode .admin-shell .table-card .stage-badge .stage-dot{width:7px;height:7px;border-radius:50%;display:inline-block}
 .crm-mode .admin-shell .table-card .stage-badge .stage-dot-new{background:#22c55e}
 .crm-mode .admin-shell .table-card .stage-badge .stage-dot-contacted{background:#3b82f6}
 .crm-mode .admin-shell .table-card .stage-badge .stage-dot-qualified{background:#8b5cf6}
@@ -28,25 +37,25 @@ html.crm-mode,html.crm-mode body,html.crm-mode button,html.crm-mode input,html.c
 .crm-mode .admin-shell .table-card .stage-badge .stage-dot-negotiation{background:#b94700}
 .crm-mode .admin-shell .table-card .stage-badge .stage-dot-won{background:#10b981}
 .crm-mode .admin-shell .table-card .stage-badge .stage-dot-lost{background:#9ca3af}
-.crm-mode .admin-shell .bulk-bar{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid #f4f7ff;border-radius:12px;background:#fff;margin-bottom:16px;flex-wrap:wrap}
+.crm-mode .admin-shell .bulk-bar{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid #f4f7ff;border-radius:10px;background:#fff;margin-bottom:14px;flex-wrap:wrap}
 .crm-mode .admin-shell .bulk-bar label.check{margin:0}
-.crm-mode .admin-shell .bulk-bar .stage-badge{font-size:12px;padding:4px 10px}
+.crm-mode .admin-shell .bulk-bar .stage-badge{font-size:11px;padding:3px 9px}
 
-/* Desktop layout: wide table, sidebar fixed */
+/* Desktop: table fills container, no horizontal scroll */
 @media(min-width:851px){
-  .crm-mode .admin-shell .table-card table{min-width:900px}
-  .crm-mode .admin-shell .table-wrap{overflow-x:auto}
+  .crm-mode .admin-shell .table-card table{min-width:0;width:100%}
+  .crm-mode .admin-shell .table-wrap{overflow-x:hidden}
 }
 
 /* Mobile: stack-friendly, touch targets larger */
 @media(max-width:850px){
-  .crm-mode .admin-shell .table-card td{padding:12px 10px;font-size:12.5px}
-  .crm-mode .admin-shell .table-card thead th{padding:10px 8px;font-size:11px}
-  .crm-mode .admin-shell .table-card .actions{flex-direction:column;gap:6px;align-items:flex-start}
-  .crm-mode .admin-shell .table-card .actions .secondary{width:100%;justify-content:flex-start;padding:8px 10px;font-size:12.5px}
+  .crm-mode .admin-shell .table-card td{padding:10px 8px;font-size:12.5px}
+  .crm-mode .admin-shell .table-card thead th{padding:8px 6px;font-size:10px}
+  .crm-mode .admin-shell .table-card .actions{flex-direction:row;gap:6px;align-items:center;flex-wrap:wrap}
+  .crm-mode .admin-shell .table-card .actions .secondary{font-size:11px;padding:6px 10px;min-height:32px}
   .crm-mode .admin-shell .table-card td:last-child{width:auto;white-space:normal}
-  .crm-mode .admin-shell .table-card .value-cell{text-align:left}
-  .crm-mode .admin-shell .table-card .date-cell{display:block;margin-top:4px}
+  .crm-mode .admin-shell .table-card .value-cell{text-align:right}
+  .crm-mode .admin-shell .table-card .date-cell{white-space:nowrap}
 }
 
 /* Workscape operational UI: same three-colour design tokens, light in all OS modes. */
