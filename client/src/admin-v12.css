@@ -83,6 +83,35 @@ html.crm-mode,html.crm-mode body,html.crm-mode button,html.crm-mode input,html.c
 .crm-mode .admin-shell .sidebar button.selected{background:#f4f7ff;color:#b94700;font-weight:650}
 .crm-mode .admin-shell .sidebar button.selected:hover{background:#f4f7ff}
 
+/* ---- Admin shell: full-height flex layout (header + main + footer) ---- */
+html.crm-mode,html.crm-mode body{height:100%;margin:0}
+html.crm-mode body{display:flex;flex-direction:column;min-height:100vh}
+.crm-mode .admin-shell{flex:1;display:flex;flex-direction:column;overflow:hidden;min-height:0}
+
+/* ---- CRM layout: sidebar + workspace ---- */
+.crm-mode .crm{display:flex;flex-direction:column;height:100%;min-height:0}
+.crm-mode .admin-mobile-nav{display:none;position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #f4f7ff;padding:8px 16px;gap:8px;align-items:center;font-size:13px}
+.crm-mode .crm-body{flex:1;display:flex;overflow:hidden;min-height:0}
+.crm-mode .sidebar{width:260px;flex-shrink:0;overflow-y:auto;border-right:1px solid #f4f7ff;background:#fff}
+.crm-mode .workspace{flex:1;overflow-y:auto;background:#fff;padding:24px clamp(16px,4vw,32px) 32px;min-width:0}
+
+/* ---- Titlebar: sticky, not clipped behind header ---- */
+.crm-mode .admin-shell .titlebar.admin-title{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #f4f7ff;padding-bottom:16px;margin-bottom:24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.crm-mode .admin-shell .titlebar.admin-title > div{flex:1;min-width:0}
+.crm-mode .admin-shell .titlebar.admin-title h1{margin:0 0 2px;font-size:clamp(24px,2.5vw,32px);letter-spacing:-.03em}
+.crm-mode .admin-shell .titlebar.admin-title .muted{margin:0;font-size:13px;color:#505661}
+.crm-mode .admin-shell .titlebar.admin-title .links{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+
+/* ---- Mobile: sidebar overlay, hamburger visible ---- */
+@media(max-width:850px){
+  .crm-mode .admin-mobile-nav{display:flex}
+  .crm-mode .crm-body{flex-direction:column}
+  .crm-mode .sidebar{width:100%;height:auto;max-height:300px;position:relative;border-right:0;border-bottom:1px solid #f4f7ff}
+  .crm-mode .sidebar.is-open{display:block}
+  .crm-mode .sidebar{display:none;position:absolute;top:0;left:0;right:0;z-index:30;box-shadow:0 4px 20px rgba(20,33,61,.12)}
+  .crm-mode .workspace{padding:16px}
+}
+
 /* Desktop: table fills container, no horizontal scroll */
 @media(min-width:851px){
   .crm-mode .admin-shell .table-card table{min-width:0;width:100%}
